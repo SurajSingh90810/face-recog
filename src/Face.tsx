@@ -3,7 +3,7 @@ import * as faceapi from "@vladmandic/face-api";
 
 interface FaceData {
   detailedGender: string;  
-  rawGender: string;       
+  rawGender: string;       ///////////////////
   genderProbability: number;
   age: number;
   expression: string;

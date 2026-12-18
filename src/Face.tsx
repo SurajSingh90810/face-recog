@@ -2,7 +2,7 @@ import React, { useRef, useEffect, useState } from "react";
 import * as faceapi from "@vladmandic/face-api";
 
 interface FaceData {
-  detailedGender: string; // Boy, Girl, Man, Woman
+  detailedGender: string;  
   rawGender: string;      // Male, Female
   genderProbability: number;
   age: number;
